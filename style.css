@@ -1,0 +1,119 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f7fa; 
+    margin: 0;
+    padding: 20px;
+    color: #2b1d1d;
+}
+
+h1 {
+    text-align: center;
+    color: #b32424;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #530505;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+/* ---- FLEX LAYOUT ---- */
+.form-section {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.form-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    width: 300px;
+    border: 1px solid #b32424;
+}
+
+/* Inner spacing */
+.inner-form div {
+    margin-bottom: 10px;
+}
+
+/* ---- Inputs & Buttons ---- */
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b32424; 
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+input, select {
+    background: #fff;
+    color: #2b1d1d;
+}
+
+input:focus, select:focus {
+    border-color: #e60000;
+    outline: none;
+    box-shadow: 0 0 4px rgba(230, 0, 0, 0.3);
+}
+
+button {
+    background: #b32424;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #e60000;
+}
+
+/* ---- Filter + Table ---- */
+.filter-box {
+    margin: 15px 0;
+    text-align: center;
+}
+
+/* Stretch attendance select to table width */
+.filter-box select {
+    width: 50%; 
+    padding: 10px;
+}
+
+.short-table {
+    width: 50%;
+    margin: auto;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid #b32424;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+th {
+    background: #b32424;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    color: #2b1d1d;
+}
+
+tr:hover {
+    background: #fceaea; 
+}
